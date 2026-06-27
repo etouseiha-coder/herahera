@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Ace</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0d1117;
+    color:white;
+}
+header{
+    background:#0066ff;
+    padding:20px;
+    text-align:center;
+    font-size:35px;
+    font-weight:bold;
+}
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:30px;
+}
+.card{
+    background:#161b22;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    transition:.3s;
+    cursor:pointer;
+}
+.card:hover{
+    transform:scale(1.05);
+    background:#1f6feb;
+}
+h2{
+    margin-top:0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+📚 Study Ace
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>📖 学習モード</h2>
+<p>教科ごとに勉強</p>
+</div>
+
+<div class="card">
+<h2>📝 実戦テスト</h2>
+<p>定期テスト風問題</p>
+</div>
+
+<div class="card">
+<h2>🎯 ランダム10問</h2>
+<p>毎日チャレンジ</p>
+</div>
+
+<div class="card">
+<h2>📊 成績</h2>
+<p>点数・正答率</p>
+</div>
+
+<div class="card">
+<h2>❌ 間違えた問題</h2>
+<p>復習しよう</p>
+</div>
+
+<div class="card">
+<h2>⚙️ 設定</h2>
+<p>テーマ変更など</p>
+</div>
+
+</div>
+
+</body>
+</html>
